@@ -62,11 +62,6 @@
       "remark": "2026-10-01 实测 200 / 18KB"
     },
     {
-      "name": "hgyx",
-      "url": "https://api.hgyx.vip/hgyx.json",
-      "remark": "2026-10-01 实测 200 / 9.8KB"
-    },
-    {
       "name": "kstore 9280",
       "url": "https://9280.kstore.vip/newwex.json",
       "remark": "2026-10-01 实测 200 / 33KB"
