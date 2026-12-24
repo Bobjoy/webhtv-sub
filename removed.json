@@ -1,20 +1,20 @@
 {
   "items": [
     {
-      "name": "斗鱼一起看",
-      "url": "https://live.freetv.top/douyuyqk.m3u",
-      "remark": "2026-10-01 实测 200 / 174KB",
-      "source": "live",
-      "removedAt": "2026-12-23",
-      "reason": "超时 20s"
+      "name": "dxawi",
+      "url": "https://dxawi.github.io/0/0.json",
+      "remark": "2026-10-01 实测 200 / 18KB",
+      "source": "vod",
+      "removedAt": "2026-12-24",
+      "reason": "HTTP 404"
     },
     {
-      "name": "斗鱼一起看",
-      "url": "https://live.freetv.top/douyuyqk.m3u",
-      "remark": "2026-10-01 实测 200 / 174KB",
-      "source": "live",
-      "removedAt": "2026-12-23",
-      "reason": "超时 20s"
+      "name": "俊佬接口",
+      "url": "http://home.jundie.top:81/top98.json",
+      "remark": "2026-10-01 实测 200 / 16KB",
+      "source": "vod",
+      "removedAt": "2026-12-24",
+      "reason": "HTTP 500"
     },
     {
       "name": "肥猫接口",
