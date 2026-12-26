@@ -65,6 +65,11 @@
       "name": "hgyx",
       "url": "https://api.hgyx.vip/hgyx.json",
       "remark": "2026-10-01 实测 200 / 9.8KB"
+    },
+    {
+      "name": "俊佬接口",
+      "url": "http://home.jundie.top:81/top98.json",
+      "remark": "2026-10-01 实测 200 / 16KB"
     }
   ]
 }
