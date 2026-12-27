@@ -5,6 +5,14 @@
       "url": "https://live.freetv.top/douyuyqk.m3u",
       "remark": "2026-10-01 实测 200 / 174KB",
       "source": "live",
+      "removedAt": "2026-12-27",
+      "reason": "超时 20s"
+    },
+    {
+      "name": "斗鱼一起看",
+      "url": "https://live.freetv.top/douyuyqk.m3u",
+      "remark": "2026-10-01 实测 200 / 174KB",
+      "source": "live",
       "removedAt": "2026-12-25",
       "reason": "超时 20s"
     },
@@ -15,14 +23,6 @@
       "source": "vod",
       "removedAt": "2026-12-24",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "俊佬接口",
-      "url": "http://home.jundie.top:81/top98.json",
-      "remark": "2026-10-01 实测 200 / 16KB",
-      "source": "vod",
-      "removedAt": "2026-12-24",
-      "reason": "HTTP 500"
     },
     {
       "name": "肥猫接口",
