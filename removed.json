@@ -1,27 +1,19 @@
 {
   "items": [
     {
+      "name": "FongMi 252035",
+      "url": "https://www.252035.xyz/z/FongMi.json",
+      "remark": "2026-10-01 实测 200 / 18KB",
+      "source": "vod",
+      "removedAt": "2027-01-01",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "斗鱼一起看",
       "url": "https://live.freetv.top/douyuyqk.m3u",
       "remark": "2026-10-01 实测 200 / 174KB",
       "source": "live",
       "removedAt": "2026-12-30",
-      "reason": "超时 20s"
-    },
-    {
-      "name": "斗鱼一起看",
-      "url": "https://live.freetv.top/douyuyqk.m3u",
-      "remark": "2026-10-01 实测 200 / 174KB",
-      "source": "live",
-      "removedAt": "2026-12-29",
-      "reason": "超时 20s"
-    },
-    {
-      "name": "斗鱼一起看",
-      "url": "https://live.freetv.top/douyuyqk.m3u",
-      "remark": "2026-10-01 实测 200 / 174KB",
-      "source": "live",
-      "removedAt": "2026-12-27",
       "reason": "超时 20s"
     },
     {
